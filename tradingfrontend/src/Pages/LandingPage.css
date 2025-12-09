@@ -1,0 +1,189 @@
+/* .home-container {
+  height: 100vh;
+  width: 100vw;
+  background: #0a0d36;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 55px;
+  color: #387478;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 20px;
+  color: #d2d2d2;
+  font-size: 18px;
+  max-width: 700px;
+}
+
+.start-btn {
+  margin-top: 35px;
+  padding: 12px 28px;
+  background: #387478;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  opacity: 0.85;
+} */
+/* Full Page Layout */
+/* Overall Wrapper */
+.home-wrapper {
+  background: #ffffff; /* white background */
+  color: #000; /* black text */
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #ffffff;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+}
+
+.site-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #387478; /* teal brand color */
+}
+
+/* Divider line under header */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: #222222; /* slight black line */
+  opacity: 0.15;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #387478; /* teal heading color */
+  max-width: 650px;
+}
+
+.hero-text p {
+  margin-top: 18px;
+  color: #333;
+  font-size: 18px;
+  max-width: 550px;
+}
+
+/* Google Button */
+.google-btn {
+  margin-top: 30px;
+  padding: 14px 32px;
+  background-color: #387478;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.google-btn:hover {
+  opacity: 0.85;
+}
+
+/* HERO IMAGE */
+.hero-image img {
+  width: 440px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.1);
+}
+
+/* AGENTS SECTION */
+.agents-section {
+  padding: 50px 80px;
+  text-align: center;
+}
+
+.agents-section h2 {
+  font-size: 32px;
+  color: #387478;
+  margin-bottom: 40px;
+}
+
+/* Cards */
+.agent-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.agent-card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: left;
+  transition: 0.3s;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.agent-card:hover {
+  background: #e8e8e8;
+  transform: translateY(-5px);
+}
+
+.agent-card h3 {
+  color: #387478;
+  margin-bottom: 10px;
+}
+
+.agent-card p {
+  color: #333;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 90%;
+  }
+
+  .agent-grid {
+    grid-template-columns: 1fr;
+  }
+}

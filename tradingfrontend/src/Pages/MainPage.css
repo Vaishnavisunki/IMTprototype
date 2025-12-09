@@ -1,0 +1,154 @@
+.main-container {
+  display: flex;
+  background: white;
+}
+
+/* Content on right side */
+.content {
+  margin-left: 280px;
+  padding: 40px 60px;
+  width: 100%;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #387478;
+}
+
+.page-subtitle {
+  margin-top: 5px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* INPUT SECTION */
+.input-grid {
+  display: flex;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.input-box label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.input-box input {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* RISK CARDS */
+.section-title {
+  margin-top: 35px;
+  font-size: 20px;
+  color: #387478;
+}
+
+.risk-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.risk-card {
+  padding: 18px;
+  background: #f2f2f2;
+  border-radius: 12px;
+  width: 160px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.risk-card:hover {
+  background: #e6e6e6;
+}
+
+.risk-card.active {
+  background: #d4eae8;
+  border: 2px solid #387478;
+}
+
+/* GENERATE BUTTON */
+.generate-btn {
+  margin-top: 30px;
+  padding: 14px 20px;
+  background: #387478;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  opacity: 0.85;
+}
+
+/* CARDS */
+.card {
+  background: #f7f7f7;
+  padding: 25px;
+  border-radius: 14px;
+  margin-top: 30px;
+  position: relative;
+  border: 1px solid #e0e0e0;
+}
+
+.card h3 {
+  color: #387478;
+}
+
+.tag {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: white;
+}
+
+.tag.buy {
+  background-color: #4caf50;
+}
+
+/* PDF SECTION */
+.pdf-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pdf-buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.view-btn,
+.download-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-btn {
+  background: #d4eae8;
+  color: #387478;
+}
+
+.download-btn {
+  background: #387478;
+  color: white;
+}
